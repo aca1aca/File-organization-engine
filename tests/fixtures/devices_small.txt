@@ -1,0 +1,5 @@
+10 Device_A BrandA Phone 100 USA 100.00 YES
+20 Device_B BrandB Phone 100 USA 200.00 YES
+30 Device_C BrandC Laptop 100 USA 300.00 NO
+40 Device_D BrandD Laptop 100 USA 400.00 YES
+50 Device_E BrandE Tablet 100 USA 500.00 YES

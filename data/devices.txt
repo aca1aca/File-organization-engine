@@ -1,0 +1,13 @@
+1 Samsung_Galaxy_S23 Samsung Phone 180 South_Korea 899.99 YES
+2 iPhone_15_Pro Apple Phone 206 USA 1199.99 YES
+3 MacBook_Air_M2 Apple Laptop 1240 USA 1299.00 NO
+4 Dell_XPS_15 Dell Laptop 1800 USA 1599.99 YES
+5 Sony_WH1000XM5 Sony Headphones 250 Japan 399.99 YES
+6 AirPods_Pro_2 Apple Headphones 56 USA 249.99 YES
+7 iPad_Air Apple Tablet 461 USA 649.99 YES
+8 Samsung_Tab_S9 Samsung Tablet 498 South_Korea 549.99 NO
+9 Logitech_MX_Master Logitech Mouse 141 Switzerland 99.99 YES
+10 Razer_DeathAdder Razer Mouse 105 USA 69.99 YES
+11 PlayStation_5 Sony Console 4500 Japan 499.99 NO
+12 Xbox_Series_X Microsoft Console 4450 USA 499.99 YES
+13 Nintendo_Switch Nintendo Console 398 Japan 349.99 YES

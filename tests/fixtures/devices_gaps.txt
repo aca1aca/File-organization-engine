@@ -1,0 +1,13 @@
+10 Device_A BrandA Phone 100 USA 100.00 YES
+20 Device_B BrandB Phone 100 USA 200.00 YES
+30 Device_C BrandC Laptop 100 USA 300.00 NO
+40 Device_D BrandD Laptop 100 USA 400.00 YES
+50 Device_E BrandE Tablet 100 USA 500.00 YES
+60 Device_F BrandF Tablet 100 USA 600.00 YES
+70 Device_G BrandG Mouse 100 USA 700.00 NO
+80 Device_H BrandH Mouse 100 USA 800.00 YES
+90 Device_I BrandI Console 100 USA 900.00 YES
+100 Device_J BrandJ Console 100 USA 1000.00 YES
+110 Device_K BrandK Console 100 USA 1100.00 YES
+120 Device_L BrandL Phone 100 USA 1200.00 YES
+130 Device_M BrandM Phone 100 USA 1300.00 YES
